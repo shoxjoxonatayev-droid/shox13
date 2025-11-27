@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #eef2f3;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.App {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin: 20px 0;
+}
+
+.card {
+  background: #fff;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-left: 6px solid #5a8dee;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.15s;
+}
+
+.card p {
+  margin: 2px 0;
+  color: #555;
+}
+
+button {
+  background: #ff4d4f;
+  border: none;
+  padding: 10px 14px;
+  font-size: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+}
